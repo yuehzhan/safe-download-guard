@@ -1,4 +1,4 @@
-# 安全ダウンロード・ガード（Win10 / Linux）
+# 安全ダウンロード・ガード スキル（safe-download-guard skill, Win10 / Linux）
 
 [English](README.md) | [繁體中文](README_zh-TW.md) | [简体中文](README_zh-CN.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md) | [Français](README_fr.md)
 
