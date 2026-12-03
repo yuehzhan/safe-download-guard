@@ -1,10 +1,10 @@
-# Safe Download Guard (Win10 / Linux)
+# Safe Download Guard (Windows / Linux)
 
 English | [繁體中文](README_zh-TW.md) | [简体中文](README_zh-CN.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md) | [Français](README_fr.md)
 
 Two short agent skills that stop an AI agent (or a person) from installing malware hidden behind fake GitHub / Hugging Face projects. Copy the folder for your system into your agent's skills folder.
 
-- [`win10/`](win10/SKILL.md): for Windows 10 PCs (PowerShell hash and signature checks, Windows Sandbox).
+- [`windows/`](windows/SKILL.md): for Windows 10 and 11 PCs (PowerShell hash and signature checks, Windows Sandbox).
 - [`linux/`](linux/SKILL.md): for Linux machines and cloud boxes (sha256 / GPG checks, user-level installs).
 
 Each folder has a `SKILL.md` (the rules) and a `reference.md` (background and worked examples, read only when needed). The skills are written in English only; the README is available in 7 languages. The English README is authoritative.
