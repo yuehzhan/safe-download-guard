@@ -12,3 +12,7 @@ Deux courtes compétences qui empêchent un agent IA (ou une personne) d'install
 Chaque dossier contient un `SKILL.md` (les règles) et un `reference.md` (contexte et exemples, à lire seulement au besoin). Les compétences sont rédigées en anglais uniquement ; le README existe en plusieurs langues.
 
 Ces fichiers ne contiennent aucun programme qui se connecte seul au réseau, ni compte intégré.
+
+Copiez le dossier complet (il doit contenir `SKILL.md` et `reference.md`).
+
+Licence : [MIT](LICENSE). Ces skills sont une aide fondée sur des règles empiriques, fournie en l'état : elles aident un agent à éviter les pièges courants, mais ne peuvent pas détecter tous les logiciels malveillants et ne remplacent ni un antivirus ni un bac à sable.

@@ -12,3 +12,7 @@ Dos habilidades breves que evitan que un agente de IA (o una persona) instale ma
 Cada carpeta tiene un `SKILL.md` (las reglas) y un `reference.md` (contexto y ejemplos; se lee solo cuando hace falta). Las habilidades están solo en inglés; el README está disponible en varios idiomas.
 
 Los archivos no contienen programas que se conecten a la red por sí solos ni cuentas integradas.
+
+Copia la carpeta completa (debe incluir `SKILL.md` y `reference.md`).
+
+Licencia: [MIT](LICENSE). Estas skills son una ayuda basada en reglas prácticas y se ofrecen tal cual: ayudan a un agente a evitar trampas comunes, pero no pueden detectar todo el malware y no sustituyen al antivirus ni a un sandbox.
