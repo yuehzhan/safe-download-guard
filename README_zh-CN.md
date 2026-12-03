@@ -1,4 +1,4 @@
-# 安全下载守则（Win10 / Linux）
+# 安全下载守门员技能（safe-download-guard skill，Win10 / Linux）
 
 [English](README.md) | [繁體中文](README_zh-TW.md) | 简体中文 | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md) | [Français](README_fr.md)
 
